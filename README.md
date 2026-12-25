@@ -1,11 +1,11 @@
 # Protein-Mutation-Hotspot-Analysis
 
 ## Overview
-This project explores mutation-prone amino acid residues (hotspots) within the SARS-CoV-2 Wuhan reference spike protein sequence (YP_009724390.1__) obtained from the NCBI Protein database. A dataset of 50 SARS-CoV-2 spike protein sequences was aligned to the Wuhan reference sequence to identify amino acid positions containing mutations. Residues with one or more observed mutations relative to the reference sequence were classified as mutation hotspots.
+This project investigates whether sequence-derived and structural features can identify mutation-prone residues in the SARS-CoV-2 spike protein. I used 50 spike-protein sequences from the NCBI Protein Database and aligned them to the Wuhan reference sequence, YP_009724390.1. Residues were labeled as mutation hotspots when at least one sequence contained an amino-acid change at that position relative to the reference.
 
-Multiple machine learning models were developed and evaluated for hotspot prediction, including Logistic Regression, Elastic Net, Random Forest, XGBoost, and a Convolutional Neural Network (CNN). Model performance was compared using standard classification metrics, with the Random Forest model selected for interactive visualization.
+I developed an end-to-end machine-learning workflow that included sequence preprocessing, hotspot labeling, residue-level feature engineering, model training, and performance evaluation. I compared Logistic Regression, Elastic Net, Random Forest, XGBoost, and Convolutional Neural Network models using ROC-AUC, PR-AUC, and F1 score.
 
-The selected model's predictions are displayed through an interactive protein visualization, where residues are colored according to their predicted hotspot probability. Users can explore the protein by selecting individual residues to view prediction probabilities, predicted and actual classifications, and model performance.
+Random Forest achieved the strongest ROC-AUC and PR-AUC performance among the evaluated models and was selected for the interactive protein viewer. The visualization displays each residue according to its predicted hotspot probability and allows users to inspect predicted probabilities, actual and predicted classifications, and model performance at the residue level.
 
 
 ## Features 
